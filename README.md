@@ -49,3 +49,12 @@ Data Sources → Bronze → Silver → Gold → Dashboard
 - Store API credentials securely.
 - Use only free resources.
 
+
+## Day 2 - Dataset Acquisition
+
+- Acquired three genuine AI evaluation datasets.
+- Stored raw datasets in Unity Catalog.
+- Loaded datasets using PySpark.
+- Inspected schemas and performed quality checks.
+- Generated dataset summary.
+- Documented data governance requirements.
