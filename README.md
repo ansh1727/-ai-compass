@@ -58,3 +58,11 @@ Data Sources → Bronze → Silver → Gold → Dashboard
 - Inspected schemas and performed quality checks.
 - Generated dataset summary.
 - Documented data governance requirements.
+
+## Day 3 - Data Processing
+
+- Implemented Bronze and Silver layers.
+- Created six Delta tables.
+- Performed data cleaning using PySpark.
+- Generated a data quality report.
+- Prepared datasets for model performance analysis.
